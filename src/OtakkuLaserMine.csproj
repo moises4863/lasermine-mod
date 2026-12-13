@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Version>1.0.0</Version>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(CounterStrikeSharpApiPath)' == ''">
+    <PackageReference Include="CounterStrikeSharp.API" Version="1.0.381" PrivateAssets="all" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(CounterStrikeSharpApiPath)' != ''">
+    <Reference Include="CounterStrikeSharp.API" HintPath="$(CounterStrikeSharpApiPath)" Private="false" />
+    <Reference Include="Microsoft.Extensions.Logging.Abstractions" HintPath="$(LoggingAbstractionsPath)" Private="false" />
+    <Reference Include="Microsoft.Extensions.Localization.Abstractions" HintPath="$(LocalizationAbstractionsPath)" Private="false" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="lang/*.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
