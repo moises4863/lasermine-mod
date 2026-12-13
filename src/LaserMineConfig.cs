@@ -1,6 +1,6 @@
 using CounterStrikeSharp.API.Core;
 
-namespace OtakkuLaserMine;
+namespace LasermineMod;
 
 public sealed class LaserMineConfig : BasePluginConfig
 {
