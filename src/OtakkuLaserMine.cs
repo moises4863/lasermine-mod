@@ -14,7 +14,7 @@ namespace OtakkuLaserMine;
 [MinimumApiVersion(381)]
 public sealed class OtakkuLaserMine : BasePlugin, IPluginConfig<LaserMineConfig>
 {
-    public override string ModuleName => "Otakku Laser Mine";
+    public override string ModuleName => "Lasermine Mod";
     public override string ModuleAuthor => "Otakku";
     public override string ModuleVersion => "1.0.0";
     public LaserMineConfig Config { get; set; } = new();
