@@ -9,10 +9,10 @@ using CounterStrikeSharp.API.Modules.Commands;
 using CounterStrikeSharp.API.Modules.Utils;
 using Microsoft.Extensions.Logging;
 
-namespace OtakkuLaserMine;
+namespace LasermineMod;
 
 [MinimumApiVersion(381)]
-public sealed class OtakkuLaserMine : BasePlugin, IPluginConfig<LaserMineConfig>
+public sealed class LasermineMod : BasePlugin, IPluginConfig<LaserMineConfig>
 {
     public override string ModuleName => "Lasermine Mod";
     public override string ModuleAuthor => "Otakku";
@@ -570,7 +570,7 @@ public sealed class OtakkuLaserMine : BasePlugin, IPluginConfig<LaserMineConfig>
     {
         var beam = Utilities.CreateEntityByName<CBeam>("beam");
         if (beam is not { IsValid: true })
-            throw new InvalidOperationException("Entidad beam no disponible.");
+            throw new InvalidOperationException("Beam entity is unavailable.");
         try
         {
             beam.BeamType = BeamType_t.BEAM_POINTS;
