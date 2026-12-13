@@ -1,8 +1,8 @@
-# Otakku Laser Mine
+# Lasermine Mod
 
 A Counter-Strike 2 server plugin for Zombie Mod. Players can buy laser trip mines, mount them on walls or floors, and recover mines they placed. The **V1.0** package includes all five HW20 model variants and a blue laser preset.
 
-![Otakku Laser Mine HW20 variants](Otakku_Laser_Mine_HW20_Variants.png)
+![Lasermine Mod HW20 variants](Otakku_Laser_Mine_HW20_Variants.png)
 
 ## Requirements
 
@@ -13,7 +13,7 @@ A Counter-Strike 2 server plugin for Zombie Mod. Players can buy laser trip mine
 
 ## Install
 
-1. Download `OtakkuLaserMine_V1.0.zip` from [Releases](../../releases).
+1. Download `Lasermine_Mod_V1.0.zip` from [Releases](../../releases).
 2. Extract the contents of its `game/` folder into the server's `game/` directory. The archive contains the DLL, the required `lang/en.json`, a server config, and the compiled HW20 resources.
 3. Mount the bundled `otakku_models` resources as part of your server's addon setup and distribute that addon to clients. If you already use an addon with this name, merge the included files into it.
 4. Start or change the map to precache the model. Change the map again after switching `ModelPath`.
