@@ -1,6 +1,6 @@
 using System.Numerics;
 
-namespace OtakkuLaserMine;
+namespace LasermineMod;
 
 internal static class LaserGeometry
 {
