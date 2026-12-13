@@ -18,7 +18,7 @@ A Counter-Strike 2 server plugin for Zombie Mod. Players can buy laser trip mine
 3. Mount the bundled `otakku_models` resources as part of your server's addon setup and distribute that addon to clients. If you already use an addon with this name, merge the included files into it.
 4. Start or change the map to precache the model. Change the map again after switching `ModelPath`.
 
-For an existing installation, update the plugin folder and merge settings into your current JSON. Keep `lang/en.json` next to the DLL inside its `lang` directory.
+When upgrading from the original V1.0 build, stop the server, back up your existing plugin settings, and move the old plugin folder out of the CounterStrikeSharp plugins directory. Install the new build and merge your saved settings into the new `LasermineMod.json` before restarting. Keep `lang/en.json` next to the DLL inside its `lang` directory.
 
 ## Player controls
 
@@ -36,7 +36,7 @@ To enable **N**, enter this in the CS2 client console:
 bind "n" "css_lasermine"
 ```
 
-The release also includes `client/otakku_lasermine_bind.cfg`. Copy it to your local `game/csgo/cfg/` and run `exec otakku_lasermine_bind` if you prefer a config file. Each player controls their own key bindings.
+The release also includes `client/lasermine_mod_bind.cfg`. Copy it to your local `game/csgo/cfg/` and run `exec lasermine_mod_bind` if you prefer a config file. Each player controls their own key bindings.
 
 ## How the mine works
 
@@ -65,7 +65,7 @@ The actual addon files use the compiled `.vmdl_c`, `.vmat_c`, and `.vtex_c` exte
 
 ## Server configuration
 
-Edit `game/csgo/addons/counterstrikesharp/configs/plugins/OtakkuLaserMine/OtakkuLaserMine.json`.
+Edit `game/csgo/addons/counterstrikesharp/configs/plugins/LasermineMod/LasermineMod.json`.
 
 | Settings | What they control |
 | --- | --- |
@@ -85,7 +85,7 @@ Edit `game/csgo/addons/counterstrikesharp/configs/plugins/OtakkuLaserMine/Otakku
 With the .NET 10 SDK installed:
 
 ```sh
-dotnet build src/OtakkuLaserMine.csproj -c Release
+dotnet build src/LasermineMod.csproj -c Release
 ```
 
 Find the DLL and language file under `src/bin/Release/net10.0/`. Model assets are distributed with the release package.
